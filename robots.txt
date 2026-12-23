@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://igor-v-new.github.io/volkov-site/sitemap.xml
