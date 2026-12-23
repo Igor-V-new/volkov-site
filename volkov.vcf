@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Волков;Игорь;Павлович;;
+FN:Игорь Волков
+ORG:2ГИС
+TITLE:Руководитель проектов
+TEL;TYPE=CELL,VOICE:+79852521041
+EMAIL;TYPE=INTERNET,WORK:ig.volkov@2gis.ru
+URL:https://t.me/Igor_V25
+URL:https://igor-v-new.github.io/volkov-site/
+X-SOCIALPROFILE;TYPE=telegram:https://t.me/Igor_V25
+NOTE:Руководитель проектов в 2ГИС
+END:VCARD
