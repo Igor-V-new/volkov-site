@@ -169,7 +169,7 @@ section[id] {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
+  gap: 14px;
   min-width: 0;
   color: var(--text);
   text-decoration: none;
@@ -177,13 +177,16 @@ section[id] {
 
 .brand__logo {
   display: block;
-  width: 48px;
-  height: 48px;
+  width: auto;
+  height: 40px;
   flex: none;
-  border-radius: 15px;
-  background: #ffffff;
-  object-fit: cover;
-  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.3);
+}
+
+.brand__divider {
+  width: 1px;
+  height: 30px;
+  flex: none;
+  background: var(--line-strong);
 }
 
 .brand__text {
@@ -1681,6 +1684,26 @@ section[id] {
   }
 }
 
+@media (max-width: 920px) {
+  .site-header {
+    flex-wrap: wrap;
+    row-gap: 12px;
+  }
+
+  .nav {
+    width: 100%;
+    justify-content: space-between;
+    gap: 0;
+    padding: 4px;
+  }
+
+  .nav a {
+    flex: 1 1 auto;
+    justify-content: center;
+    padding: 8px 12px;
+  }
+}
+
 @media (max-width: 900px) {
   .prod-grid {
     grid-template-columns: minmax(0, 1fr);
@@ -1772,17 +1795,13 @@ section[id] {
   .brand__role {
     display: none;
   }
-}
-
-@media (max-width: 640px) {
-  .brand__text {
-    display: none;
-  }
 
   .brand__logo {
-    width: 42px;
-    height: 42px;
-    border-radius: 13px;
+    height: 34px;
+  }
+
+  .brand__divider {
+    height: 24px;
   }
 }
 
@@ -1805,10 +1824,20 @@ section[id] {
     gap: 12px;
   }
 
+  .brand {
+    gap: 10px;
+  }
+
   .brand__logo {
-    width: 38px;
-    height: 38px;
-    border-radius: 12px;
+    height: 30px;
+  }
+
+  .brand__divider {
+    height: 22px;
+  }
+
+  .brand__name {
+    font-size: 15px;
   }
 
   .nav {
@@ -2076,20 +2105,7 @@ section[id] {
 }
 
 @media (max-width: 380px) {
-  .site-header {
-    flex-wrap: wrap;
-    row-gap: 12px;
-  }
-
-  .nav {
-    width: 100%;
-    justify-content: space-between;
-    gap: 0;
-  }
-
   .nav a {
-    flex: 1 1 auto;
-    justify-content: center;
     padding: 8px 6px;
     font-size: 12px;
   }
