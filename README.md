@@ -10,6 +10,13 @@
 python -m http.server 8000
 ```
 
+## Публикация
+
+- Сайт на GitHub Pages: <https://igor-v-new.github.io/volkov-site/> (открывается без авторизации, HTTPS).
+- Репозиторий: <https://github.com/Igor-V-new/volkov-site> — ветка `main`, сайт отдаётся из корня репозитория.
+- QR-код на ссылку: `qr-code.png` (600×600) и `qr-code.svg` (векторный).
+- Чтобы обновить сайт, замените файлы в репозитории (или отправьте изменения в `main`) — GitHub Pages пересоберёт страницу автоматически за 1–2 минуты.
+
 ## Структура страницы
 
 1. Шапка с логотипом и навигацией: Продукты, Чем помогаю, Примеры, Контакты.
@@ -29,6 +36,7 @@ python -m http.server 8000
 - `assets/brusnika-izdanie-map.jpg` — скриншот карты инфраструктуры квартала «Издание» с сайта Брусники.
 - `assets/cases/*.jpg` — обложки кейсов с сайта `dev.2gis.ru` (по 2:1, 900 px по ширине): `case-megapteka.jpg`, `case-msp.jpg`, `case-apk.jpg`, `case-restaurant.jpg`, `case-nalchik.jpg`, `case-roads.jpg`.
 - `fonts/golos-text-*.woff2` — локальные файлы шрифта Golos Text (лицензия OFL).
+- `qr-code.png`, `qr-code.svg` — QR-код со ссылкой на опубликованный сайт (не встроен в страницу, предназначен для распространения).
 
 ## Палитра
 
