@@ -5,21 +5,35 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Игорь Волков — руководитель проектов в 2ГИС</title>
   <meta name="description" content="Руководитель проектов в 2ГИС: помогаю внедрять API, ГеоПоток и Логистику, выборку данных и 2ГИС Про. Задачи, примеры работ и контакты.">
+  <link rel="canonical" href="https://igor-v-new.github.io/volkov-site/">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#061a13">
 
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Игорь Волков">
   <meta property="og:locale" content="ru_RU">
   <meta property="og:title" content="Игорь Волков — руководитель проектов в 2ГИС">
   <meta property="og:description" content="Помогаю бизнесу и госсектору подбирать и внедрять продукты 2ГИС: API, ГеоПоток и Логистику, выборку данных и 2ГИС Про.">
-  <meta property="og:image" content="https://igor-v-new.github.io/volkov-site/assets/igor-volkov.jpg">
+  <meta property="og:url" content="https://igor-v-new.github.io/volkov-site/">
+  <meta property="og:image" content="https://igor-v-new.github.io/volkov-site/assets/og-cover.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Обложка сайта: Игорь Волков, руководитель проектов в 2ГИС. Помогаю бизнесу и госсектору подбирать и внедрять продукты 2ГИС.">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Игорь Волков — руководитель проектов в 2ГИС">
+  <meta name="twitter:description" content="Помогаю бизнесу и госсектору подбирать и внедрять продукты 2ГИС: API, ГеоПоток и Логистику, выборку данных и 2ГИС Про.">
+  <meta name="twitter:image" content="https://igor-v-new.github.io/volkov-site/assets/og-cover.jpg">
+  <meta name="twitter:image:alt" content="Обложка сайта: Игорь Волков, руководитель проектов в 2ГИС">
 
   <link rel="icon" type="image/png" sizes="128x128" href="assets/2gis-icon.png">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
   <link rel="preload" href="fonts/golos-text-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/2gis-logo.png" as="image">
-  <link rel="preload" href="assets/igor-volkov.jpg" as="image" type="image/jpeg">
+  <link rel="preload" href="assets/igor-volkov.jpg" as="image" type="image/jpeg" imagesrcset="assets/igor-volkov-480.jpg 480w, assets/igor-volkov-720.jpg 720w, assets/igor-volkov.jpg 1000w" imagesizes="(max-width: 520px) min(420px, calc(100vw - 72px)), (max-width: 840px) 420px, (max-width: 1128px) 46vw, 520px" fetchpriority="high">
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 
   <script type="application/ld+json">
   {
@@ -27,13 +41,26 @@
     "@type": "Person",
     "name": "Игорь Волков",
     "jobTitle": "Руководитель проектов",
+    "url": "https://igor-v-new.github.io/volkov-site/",
+    "image": "https://igor-v-new.github.io/volkov-site/assets/igor-volkov.jpg",
+    "mainEntityOfPage": "https://igor-v-new.github.io/volkov-site/",
     "worksFor": {
       "@type": "Organization",
-      "name": "2ГИС"
+      "name": "2ГИС",
+      "url": "https://2gis.ru/"
     },
     "telephone": "+7-985-252-10-41",
     "email": "ig.volkov@2gis.ru",
-    "sameAs": ["https://t.me/Igor_V25"]
+    "sameAs": ["https://t.me/Igor_V25"],
+    "knowsAbout": [
+      "Геоаналитика",
+      "Логистика и маршруты",
+      "API и SDK 2ГИС",
+      "ГеоПоток",
+      "2ГИС Про",
+      "Выборка данных",
+      "Наружная реклама"
+    ]
   }
   </script>
 </head>
@@ -95,7 +122,7 @@
         </div>
 
         <figure class="hero__media">
-          <img class="hero__photo" src="assets/igor-volkov.jpg" width="1000" height="1357" decoding="async" fetchpriority="high" alt="Игорь Волков — руководитель проектов в 2ГИС">
+          <img class="hero__photo" src="assets/igor-volkov.jpg" srcset="assets/igor-volkov-480.jpg 480w, assets/igor-volkov-720.jpg 720w, assets/igor-volkov.jpg 1000w" sizes="(max-width: 520px) min(420px, calc(100vw - 72px)), (max-width: 840px) 420px, (max-width: 1128px) 46vw, 520px" width="1000" height="1357" decoding="async" fetchpriority="high" alt="Игорь Волков — руководитель проектов в 2ГИС">
         </figure>
       </div>
     </section>
@@ -154,12 +181,21 @@
             </figure>
             <div class="prod__body">
               <h3 class="prod__title" id="prod-api-title">API</h3>
-              <p class="prod__text">Платформа 2ГИС для бизнеса и разработки: интерактивные карты, умный поиск и маршруты для сайтов, приложений и внутренних систем.</p>
-              <ul class="prod__points">
-                <li>Карты 2ГИС и редактор стилей под бренд</li>
-                <li>Поиск по адресам, телефонам, координатам и ИНН</li>
-                <li>SDK для iOS, Android, Авроры и Flutter</li>
-              </ul>
+              <details class="prod__details" open>
+                <summary class="prod__summary">
+                  <span class="prod__summary-open">Подробнее</span>
+                  <span class="prod__summary-close">Свернуть</span>
+                  <svg class="prod__summary-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+                </summary>
+                <div class="prod__details-body">
+                  <p class="prod__text">Платформа 2ГИС для бизнеса и разработки: интерактивные карты, умный поиск и маршруты для сайтов, приложений и внутренних систем.</p>
+                  <ul class="prod__points">
+                    <li>Карты 2ГИС и редактор стилей под бренд</li>
+                    <li>Поиск по адресам, телефонам, координатам и ИНН</li>
+                    <li>SDK для iOS, Android, Авроры и Flutter</li>
+                  </ul>
+                </div>
+              </details>
             </div>
             <div class="prod__foot">
               <a class="link-arrow" href="https://dev.2gis.ru/api" target="_blank" rel="noopener noreferrer">
@@ -176,11 +212,20 @@
             </figure>
             <div class="prod__body">
               <h3 class="prod__title" id="prod-geoflow-title">ГеоПоток и Логистика</h3>
-              <p class="prod__text">Контроль транспорта и выездных сотрудников в реальном времени и планирование оптимальных маршрутов.</p>
-              <ul class="prod__points prod__points--plain">
-                <li><strong>Мониторинг</strong>&nbsp;— местоположение по GPS, история перемещений, планирование смен и аналитика.</li>
-                <li><strong>Логистика</strong>&nbsp;— распределение задач между курьерами, водителями и выездными сотрудниками, маршруты с учётом ограничений.</li>
-              </ul>
+              <details class="prod__details" open>
+                <summary class="prod__summary">
+                  <span class="prod__summary-open">Подробнее</span>
+                  <span class="prod__summary-close">Свернуть</span>
+                  <svg class="prod__summary-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+                </summary>
+                <div class="prod__details-body">
+                  <p class="prod__text">Контроль транспорта и выездных сотрудников в реальном времени и планирование оптимальных маршрутов.</p>
+                  <ul class="prod__points prod__points--plain">
+                    <li><strong>Мониторинг</strong>&nbsp;— местоположение по GPS, история перемещений, планирование смен и аналитика.</li>
+                    <li><strong>Логистика</strong>&nbsp;— распределение задач между курьерами, водителями и выездными сотрудниками, маршруты с учётом ограничений.</li>
+                  </ul>
+                </div>
+              </details>
             </div>
             <div class="prod__foot prod__links">
               <a class="link-arrow" href="https://dev.2gis.ru/geoflow" target="_blank" rel="noopener noreferrer">
@@ -200,12 +245,21 @@
             </figure>
             <div class="prod__body">
               <h3 class="prod__title" id="prod-data-title">Выборка данных</h3>
-              <p class="prod__text">Выборка из базы организаций, адресов и геообъектов 2ГИС&nbsp;— для поиска B2B-клиентов и проверки клиентской базы.</p>
-              <ul class="prod__points">
-                <li>Более 500 критериев отбора</li>
-                <li>Готовые форматы: JSON, XLSX, CSV, XML</li>
-                <li>Контакты компаний, адресный план и объекты инфраструктуры</li>
-              </ul>
+              <details class="prod__details" open>
+                <summary class="prod__summary">
+                  <span class="prod__summary-open">Подробнее</span>
+                  <span class="prod__summary-close">Свернуть</span>
+                  <svg class="prod__summary-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+                </summary>
+                <div class="prod__details-body">
+                  <p class="prod__text">Выборка из базы организаций, адресов и геообъектов 2ГИС&nbsp;— для поиска B2B-клиентов и проверки клиентской базы.</p>
+                  <ul class="prod__points">
+                    <li>Более 500 критериев отбора</li>
+                    <li>Готовые форматы: JSON, XLSX, CSV, XML</li>
+                    <li>Контакты компаний, адресный план и объекты инфраструктуры</li>
+                  </ul>
+                </div>
+              </details>
             </div>
             <div class="prod__foot">
               <a class="link-arrow" href="https://dev.2gis.ru/data" target="_blank" rel="noopener noreferrer">
@@ -221,12 +275,21 @@
             </figure>
             <div class="prod__body">
               <h3 class="prod__title" id="prod-pro-title">2ГИС Про</h3>
-              <p class="prod__text">Сервис геоаналитики для бизнеса: спрос, трафик, конкуренты и другие данные по 1400+ городам России и стран СНГ.</p>
-              <ul class="prod__points">
-                <li>Настраиваемая карта и загрузка своих данных</li>
-                <li>ИИ-ассистент создаёт дашборд по запросу</li>
-                <li>Выбор локаций, оценка спроса и конкуренции</li>
-              </ul>
+              <details class="prod__details" open>
+                <summary class="prod__summary">
+                  <span class="prod__summary-open">Подробнее</span>
+                  <span class="prod__summary-close">Свернуть</span>
+                  <svg class="prod__summary-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+                </summary>
+                <div class="prod__details-body">
+                  <p class="prod__text">Сервис геоаналитики для бизнеса: спрос, трафик, конкуренты и другие данные по 1400+ городам России и стран СНГ.</p>
+                  <ul class="prod__points">
+                    <li>Настраиваемая карта и загрузка своих данных</li>
+                    <li>ИИ-ассистент создаёт дашборд по запросу</li>
+                    <li>Выбор локаций, оценка спроса и конкуренции</li>
+                  </ul>
+                </div>
+              </details>
             </div>
             <div class="prod__foot">
               <a class="link-arrow" href="https://dev.2gis.ru/pro" target="_blank" rel="noopener noreferrer">
@@ -251,14 +314,45 @@
       <div class="wrap">
         <header class="section-head">
           <h2 class="section-title" id="work-title">Примеры работ</h2>
-          <p class="section-lead">Два примера работ и три публичных кейса 2ГИС о том, как карты, API и геоаналитика решают задачи бизнеса и госсектора.</p>
+          <p class="section-lead">Мой кейс с Radar (MediaDesk Group), два примера работ и три публичных кейса 2ГИС&nbsp;— о том, как данные, карты и геоаналитика решают задачи бизнеса.</p>
         </header>
 
         <div class="cases">
+          <article class="case case--reverse case--radar" aria-labelledby="case-radar-title">
+            <figure class="case__media">
+              <div class="case__frame">
+                <img class="case__img" src="assets/radar-2gis.jpg" srcset="assets/radar-2gis-480.jpg 480w, assets/radar-2gis.jpg 770w" sizes="(max-width: 444px) calc(100vw - 32px), (max-width: 980px) 92.8vw, (max-width: 1111px) 50vw, 690px" width="770" height="519" loading="lazy" decoding="async" alt="Обложка новости AdIndex: Radar и 2ГИС объединили данные для анализа аудитории наружной рекламы">
+              </div>
+              <figcaption class="case__caption">Изображение: AdIndex</figcaption>
+            </figure>
+
+            <div class="case__content">
+              <p class="case__type">Мой клиент и мой кейс · Геоаналитика</p>
+              <h3 class="case__title" id="case-radar-title">Radar и 2ГИС: данные для анализа аудитории наружной рекламы</h3>
+              <p class="case__place">Radar · MediaDesk Group</p>
+
+              <dl class="case__facts">
+                <div class="case__fact">
+                  <dt>Задача</dt>
+                  <dd>Точнее понимать аудиторию наружной рекламы в конкретных локациях.</dd>
+                </div>
+                <div class="case__fact">
+                  <dt>Что сделано</dt>
+                  <dd>В аналитику Radar интегрировали обезличенные социально-демографические данные 2ГИС&nbsp;— пол, возраст и уровень благосостояния. Вместе с данными сотовых операторов и геолокацией они помогают точнее планировать коммуникацию.</dd>
+                </div>
+              </dl>
+
+              <a class="link-arrow" href="https://adindex.ru/news/releases/2026/10/1/349460.phtml" target="_blank" rel="noopener noreferrer">
+                <span>Читать новость на AdIndex</span>
+                <svg class="icon-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </a>
+            </div>
+          </article>
+
           <article class="case" aria-labelledby="case-vilart-title">
             <figure class="case__media">
               <div class="case__frame">
-                <img class="case__img" src="assets/vilart-2gis.jpg" width="1200" height="800" decoding="async" alt="Жилой квартал «Виларт» в Новосибирске вечером — фото из 2ГИС">
+                <img class="case__img" src="assets/vilart-2gis.jpg" srcset="assets/vilart-2gis-480.jpg 480w, assets/vilart-2gis-720.jpg 720w, assets/vilart-2gis.jpg 1200w" sizes="(max-width: 444px) calc(100vw - 32px), (max-width: 980px) 92.8vw, (max-width: 1111px) 50vw, 690px" width="1200" height="800" loading="lazy" decoding="async" alt="Жилой квартал «Виларт» в Новосибирске вечером — фото из 2ГИС">
               </div>
               <figcaption class="case__caption">Фото: 2ГИС</figcaption>
             </figure>
@@ -289,7 +383,7 @@
           <article class="case case--reverse" aria-labelledby="case-izdanie-title">
             <figure class="case__media">
               <div class="case__frame">
-                <img class="case__img" src="assets/brusnika-izdanie-map.jpg" width="1000" height="667" decoding="async" alt="Карта инфраструктуры квартала «Издание» на сайте Брусники: карта 2ГИС, категории объектов и метки">
+                <img class="case__img" src="assets/brusnika-izdanie-map.jpg" srcset="assets/brusnika-izdanie-map-480.jpg 480w, assets/brusnika-izdanie-map-720.jpg 720w, assets/brusnika-izdanie-map.jpg 1000w" sizes="(max-width: 444px) calc(100vw - 32px), (max-width: 980px) 92.8vw, (max-width: 1111px) 50vw, 690px" width="1000" height="667" loading="lazy" decoding="async" alt="Карта инфраструктуры квартала «Издание» на сайте Брусники: карта 2ГИС, категории объектов и метки">
               </div>
               <figcaption class="case__caption">Скриншот: карта на сайте проекта</figcaption>
             </figure>
@@ -334,7 +428,7 @@
           <div class="story-grid">
             <article class="story" aria-labelledby="story-megapteka-title">
               <figure class="story__media">
-                <img class="story__img" src="assets/cases/case-megapteka.jpg" width="900" height="447" decoding="async" alt="Иллюстрация к кейсу Мегаптека.ру: смартфон с картой 2ГИС и ценами в аптеках">
+                <img class="story__img" src="assets/cases/case-megapteka.jpg" srcset="assets/cases/case-megapteka-480.jpg 480w, assets/cases/case-megapteka-720.jpg 720w, assets/cases/case-megapteka.jpg 900w" sizes="(max-width: 444px) calc(100vw - 32px), (max-width: 560px) 90vw, (max-width: 860px) 42vw, (max-width: 1120px) 30vw, 405px" width="900" height="447" loading="lazy" decoding="async" alt="Иллюстрация к кейсу Мегаптека.ру: смартфон с картой 2ГИС и ценами в аптеках">
               </figure>
               <div class="story__body">
                 <p class="story__meta">API и SDK · E-commerce</p>
@@ -351,7 +445,7 @@
 
             <article class="story" aria-labelledby="story-apk-title">
               <figure class="story__media">
-                <img class="story__img" src="assets/cases/case-apk.jpg" width="900" height="447" decoding="async" alt="Иллюстрация к кейсу АПК: объёмный значок с колосом и графиком роста на зелёном фоне">
+                <img class="story__img" src="assets/cases/case-apk.jpg" srcset="assets/cases/case-apk-480.jpg 480w, assets/cases/case-apk-720.jpg 720w, assets/cases/case-apk.jpg 888w" sizes="(max-width: 444px) calc(100vw - 32px), (max-width: 560px) 90vw, (max-width: 860px) 42vw, (max-width: 1120px) 30vw, 405px" width="900" height="447" loading="lazy" decoding="async" alt="Иллюстрация к кейсу АПК: объёмный значок с колосом и графиком роста на зелёном фоне">
               </figure>
               <div class="story__body">
                 <p class="story__meta">2ГИС Про · Логистика</p>
@@ -368,7 +462,7 @@
 
             <article class="story" aria-labelledby="story-msp-title">
               <figure class="story__media">
-                <img class="story__img" src="assets/cases/case-msp.jpg" width="900" height="447" decoding="async" alt="Иллюстрация к кейсу МСП.РФ: объёмный значок с диаграммой и облака на фиолетовом фоне">
+                <img class="story__img" src="assets/cases/case-msp.jpg" srcset="assets/cases/case-msp-480.jpg 480w, assets/cases/case-msp-720.jpg 720w, assets/cases/case-msp.jpg 900w" sizes="(max-width: 444px) calc(100vw - 32px), (max-width: 560px) 90vw, (max-width: 860px) 42vw, (max-width: 1120px) 30vw, 405px" width="900" height="447" loading="lazy" decoding="async" alt="Иллюстрация к кейсу МСП.РФ: объёмный значок с диаграммой и облака на фиолетовом фоне">
               </figure>
               <div class="story__body">
                 <p class="story__meta">API и SDK · Госсектор</p>
@@ -396,6 +490,24 @@
               <p class="contacts__lead">Расскажите, что нужно сделать. Отвечу в Telegram, по телефону или на почту.</p>
             </header>
 
+            <div class="process" aria-labelledby="process-title">
+              <h3 class="process__title" id="process-title">Как начнём</h3>
+              <ol class="process__list" role="list">
+                <li class="process__step">
+                  <span class="process__num" aria-hidden="true">01</span>
+                  <span class="process__text">Пишете в Telegram, звоните или на почту</span>
+                </li>
+                <li class="process__step">
+                  <span class="process__num" aria-hidden="true">02</span>
+                  <span class="process__text">Уточняем задачу и что уже есть</span>
+                </li>
+                <li class="process__step">
+                  <span class="process__num" aria-hidden="true">03</span>
+                  <span class="process__text">Предлагаю решение и сроки</span>
+                </li>
+              </ol>
+            </div>
+
             <div class="contacts__grid">
               <div class="contacts__primary">
                 <a class="button button--dark" href="https://t.me/Igor_V25" target="_blank" rel="noopener noreferrer">
@@ -418,10 +530,17 @@
                   <span class="mini-label">Почта</span>
                   <a href="mailto:ig.volkov@2gis.ru">ig.volkov@2gis.ru</a>
                 </div>
-                <a class="vcard-link" href="volkov.vcf" download="Igor-Volkov.vcf">
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11m0 0 4-4m-4 4-4-4M5 20h14"/></svg>
-                  <span>Сохранить контакт (.vcf)</span>
-                </a>
+                <div class="contacts__actions">
+                  <a class="vcard-link" href="volkov.vcf" download="Igor-Volkov.vcf">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11m0 0 4-4m-4 4-4-4M5 20h14"/></svg>
+                    <span>Сохранить контакт (.vcf)</span>
+                  </a>
+                  <button class="share-link" type="button" id="share-btn" data-share hidden>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>
+                    <span data-share-label>Поделиться</span>
+                  </button>
+                </div>
+                <p class="sr-only" role="status" aria-live="polite" data-share-status></p>
               </div>
             </div>
 
@@ -434,5 +553,10 @@
       </div>
     </section>
   </main>
+
+  <a class="mobile-cta" id="mobile-cta" href="https://t.me/Igor_V25" target="_blank" rel="noopener noreferrer">
+    <svg class="mobile-cta__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+    <span>Написать в Telegram</span>
+  </a>
 </body>
 </html>
